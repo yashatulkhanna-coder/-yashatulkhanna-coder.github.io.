@@ -275,7 +275,8 @@ var up=d.getElementById("up");up.onclick=function(){scrollTo({top:0,behavior:rm?
 addEventListener("scroll",function(){up.classList.toggle("show",scrollY>innerHeight)},{passive:true});
 if(rm){d.getElementById("mn").classList.add("show");d.getElementById("mo").onclick=function(){try{localStorage.setItem("yk-motion","on")}catch(e){}location.reload()}}
 /* visitor stats (GoatCounter, no cookies): put your GoatCounter code between the quotes to turn on */
-var GC="";
+var GC="<script data-goatcounter="https://yashkhann95.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>";
 if(GC){var gs=d.createElement("script");gs.async=true;gs.src="https://gc.zgo.at/count.js";gs.setAttribute("data-goatcounter","https://"+GC+".goatcounter.com/count");d.head.appendChild(gs);d.getElementById("pv").hidden=false}
 d.querySelectorAll("[data-ev]").forEach(function(a){a.addEventListener("click",function(){try{if(window.goatcounter)window.goatcounter.count({path:a.dataset.ev,title:a.textContent.trim(),event:true})}catch(e){}})});
 /* progress bar + active link */
